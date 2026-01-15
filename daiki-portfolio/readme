@@ -1,0 +1,47 @@
+# Daiki Portfolio (React + Vite)
+
+This is my personal portfolio website built for job hunting.
+It showcases my background, technical skills, and selected projects.
+
+## ✨ Features
+- Dark, space-themed UI design
+- Strong hero/landing section with personal branding
+- About section with my career background and web development journey
+- Skills section presented with animated “planet” visuals
+- Projects section with GitHub links
+- Resume section (PDF download)
+- Contact section (Email / GitHub / LinkedIn)
+- Responsive layout for desktop and mobile
+
+## 🛠 Tech Stack
+- React
+- Vite
+- JavaScript
+- HTML / CSS
+
+## 🚀 Most Challenging Part
+The most challenging part of this portfolio was implementing the animated star background.
+
+It was my first time using the HTML Canvas API, so I had to learn:
+- how to draw and animate particles (stars)
+- how to control opacity and smooth animation using `requestAnimationFrame`
+- how to handle responsive resizing properly without breaking the layout
+
+This experience helped me understand how low-level rendering works and improved my problem-solving skills.
+
+## 📸 Screenshots
+> Add screenshots here (recommended)
+
+- Hero section
+- Projects section
+
+## 🔗 Links
+- GitHub: (your GitHub link)
+- Live Demo: (your deployed URL, if available)
+
+## 📩 Contact
+Feel free to reach out!
+
+- Email: your.email@example.com
+- GitHub: https://github.com/yourname
+- LinkedIn: https://www.linkedin.com/in/yourname/

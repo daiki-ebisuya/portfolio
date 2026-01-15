@@ -1,0 +1,102 @@
+.skills {
+  margin: 160px auto;
+  max-width: 1000px;
+  padding: 0 24px;
+  color: #e5e7eb;
+  
+}
+
+.skills h2 {
+  font-size: 2rem;
+  margin-bottom: 48px;
+}
+
+.skills h3 {
+  margin: 64px 0 32px;
+  font-size: 1.4rem;
+  opacity: 0.85;
+}
+
+.planet-group {
+  display: flex;
+  gap: 48px;
+  flex-wrap: wrap;
+}
+
+/* 惑星共通 */
+.planet {
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-weight: 600;
+  letter-spacing: 0.05em;
+
+  animation: float 6s ease-in-out infinite;
+  cursor: default;
+}
+
+/* 技術スキル */
+.planet.tech {
+  background: radial-gradient(
+    circle at 30% 30%,
+    #7dd3fc,
+    #0f172a
+  );
+  box-shadow: 0 0 30px rgba(125, 211, 252, 0.35);
+}
+
+/* 個人スキル */
+.planet.personal {
+  background: radial-gradient(
+    circle at 30% 30%,
+    #5eead4,
+    #022c22
+  );
+  box-shadow: 0 0 40px rgba(94, 234, 212, 0.4);
+}
+
+/* 浮遊アニメーション */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* 少しずらす（全員同じ動き回避） */
+.planet:nth-child(2) {
+  animation-delay: 1s;
+}
+.planet:nth-child(3) {
+  animation-delay: 2s;
+}
+/* モバイル最適化 */
+@media (max-width: 768px) {
+  .planet-group {
+    margin-top: 5rem;
+    justify-content: center; /* 中央寄せで崩れにくい */
+    gap: 20px;              /* gapを縮める */
+  }
+
+  .planet {
+    width: 110px !important;   /* inline styleより強制 */
+    height: 110px !important;
+    font-size: 0.85rem;
+  }
+}
+
+/* さらに小さい端末（iPhone SE対策） */
+@media (max-width: 420px) {
+  .planet {
+    width: 96px !important;
+    height: 96px !important;
+    font-size: 0.78rem;
+  }
+}

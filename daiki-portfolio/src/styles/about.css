@@ -1,0 +1,29 @@
+.about {
+  padding: 160px 24px;
+  color: #e5e7eb;
+}
+
+.about-inner {
+  max-width: 800px;
+  margin: 0 auto;
+
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 1.0s ease, transform 1.0s ease;
+}
+
+.about-inner.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.about h2 {
+  font-size: 2rem;
+  margin-bottom: 32px;
+}
+
+.about p {
+  line-height: 1.9;
+  opacity: 0.85;
+  margin-bottom: 24px;
+}

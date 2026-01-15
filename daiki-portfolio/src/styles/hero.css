@@ -1,0 +1,179 @@
+
+.hero {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  justify-content: flex-start;
+  padding-left:12vw;
+  display: flex;
+  align-items: center;   /* ★ 縦中央 */
+
+
+  background:
+    radial-gradient(circle at 15% 25%, rgba(94,234,212,0.18), transparent 45%),
+    radial-gradient(circle at 85% 70%, rgba(127,124,255,0.18), transparent 45%),
+    linear-gradient(180deg, #05070d, #070b1a);
+}
+
+
+.hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  height: 15%; /* ← 下15%だけ */
+
+  background: linear-gradient(
+    to bottom,
+    rgba(7,11,26,0),
+    #05070d
+  );
+
+  pointer-events: none;
+  z-index: 3;
+}
+
+
+
+
+
+.star-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+
+}
+
+
+/* 文字・UI */
+.hero-inner {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+
+  max-width: 720px;   /* ← 狭くするのがポイント */
+  margin-left: 0;
+
+  padding-left: 0;
+}
+
+
+
+
+.hero-title {
+  font-size: clamp(3.5rem, 7vw, 6.5rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: #e5e7eb;
+  line-height: 1.05;
+}
+
+/* 水色グロー（space portfolioの正体） */
+.hero-title span {
+  color: #5eead4;
+  text-shadow:
+    0 0 8px rgba(94,234,212,0.45),
+    0 0 24px rgba(94,234,212,0.25),
+    0 0 48px rgba(94,234,212,0.12);
+}
+
+
+.hero-subtitle {
+  margin-top: 2.2rem;
+  font-size: 1.2rem;
+  color: #9ca3af;
+  letter-spacing: 0.1em;
+
+}
+
+.hero-actions {
+  margin-top: 3.5rem;
+  display: flex;
+  gap: 1.5rem;
+}
+
+/* ボタン（宇宙系あるある） */
+.btn-primary {
+  padding: 0.9rem 2rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #5eead4, #7f7cff);
+  color: #05070d;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 0 20px rgba(94,234,212,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(94,234,212,0.6);
+}
+
+.btn-secondary {
+  padding: 0.9rem 2rem;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #e5e7eb;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.05);
+}
+
+
+
+@media (max-width: 768px) {
+  .hero-inner {
+    padding-left: 6vw;
+    padding-right: 6vw;
+  }
+
+  .hero-title {
+    font-size: clamp(2.5rem, 8vw, 4rem);
+  }
+}
+
+.hero-nav {
+  position: absolute;
+  top: 32px;
+  right: 48px;
+
+  display: flex;
+  gap: 24px;
+
+  z-index: 4;
+}
+
+.hero-nav a {
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+
+  color: rgba(229, 231, 235, 0.7);
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.hero-nav a:hover {
+  color: #5eead4;
+}
+@media (max-width: 768px) {
+  .hero-nav {
+    right: 24px;
+    top: 20px;
+    gap: 16px;
+  }
+
+  .hero-nav a {
+    font-size: 0.75rem;
+  }
+}

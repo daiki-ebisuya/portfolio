@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #05070d;
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  
+}
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  
+ 
+
+
+  color: #e5e7eb;
+}
+
